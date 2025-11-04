@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard - Clima em Tempo Real</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ Weather Dashboard</h1>
+            <p class="subtitle">Consulte informações climáticas em tempo real</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    placeholder="Digite o nome da cidade..."
+                    autocomplete="off"
+                >
+                <button id="search-btn">Buscar</button>
+            </div>
+            <div id="error-message" class="error-message"></div>
+        </div>
+
+        <div id="weather-container" class="weather-container"></div>
+    </div>
+
+    <footer>
+        <p>Desenvolvido por <strong>Antonio Davi Duarte</strong></p>
+        <p>Dados fornecidos por <a href="https://openweathermap.org" target="_blank">OpenWeatherMap</a></p>
+    </footer>
+
+    <script src="src/config.ts" type="module"></script>
+    <script src="src/types.ts" type="module"></script>
+    <script src="src/utils/weatherUtils.ts" type="module"></script>
+    <script src="src/api/weatherApi.ts" type="module"></script>
+    <script src="src/app.ts" type="module"></script>
+</body>
+</html>
+
